@@ -1,0 +1,18 @@
+{
+  "encoder": "resnet50",
+  "arch": "MAnet",
+  "seed": 42,
+  "parameter": 147440138,
+  "parameter_juta": 147.44,
+  "gflops_fvcore": 14.268,
+  "waktu_inferensi_ms_rata2": 6.199844367802143,
+  "waktu_inferensi_ms_std": 0.02148931247965043,
+  "waktu_inferensi_ms_median": 6.195821333676577,
+  "pemanasan": 10,
+  "pengukuran": 100,
+  "batch_waktu": 1,
+  "throughput_citra_per_detik": 848.7863772062622,
+  "batch_throughput": 32,
+  "presisi": "float32",
+  "perangkat": "NVIDIA GeForce RTX 5080"
+}

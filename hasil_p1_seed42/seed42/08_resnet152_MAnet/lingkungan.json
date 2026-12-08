@@ -1,0 +1,13 @@
+{
+  "waktu": "2026-12-07 14:20:42",
+  "python": "3.12.16",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91900,
+  "smp": "0.6.0",
+  "numpy": "2.5.3",
+  "perangkat": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "vram_gb": 16.6,
+  "nvidia_smi": "NVIDIA GeForce RTX 5080, 595.84, 16303 MiB"
+}

@@ -1,0 +1,18 @@
+ANALISIS seed [42] | 9 kombinasi | Dice per citra = rata-rata seed | bootstrap 1000 kali per kelas
+
+                       kombinasi         encoder       decoder  dice_macro  ik95_bawah  ik95_atas  iou_macro  hd95_macro  parameter_juta  gflops  ms_per_citra  citra_per_detik optimal_pareto
+         01_efficientnet-b0_Unet efficientnet-b0          Unet      0.8545      0.8422     0.8675     0.7841      8.8733          6.2520  2.2970        5.7650        1911.6696             ya
+        02_efficientnet-b0_MAnet efficientnet-b0         MAnet      0.7859      0.7695     0.8022     0.7035     17.4129          9.0930  2.2030        7.3564        1946.5944               
+03_efficientnet-b0_DeepLabV3Plus efficientnet-b0 DeepLabV3Plus      0.8455      0.8328     0.8573     0.7671      8.6650          4.9080  1.1090        5.4293        2264.0579             ya
+                04_resnet50_Unet        resnet50          Unet      0.8342      0.8200     0.8491     0.7608     11.0106         32.5210  8.1800        4.3189        1191.5577               
+               05_resnet50_MAnet        resnet50         MAnet      0.7456      0.7280     0.7625     0.6564     22.1775        147.4400 14.2680        6.1998         848.7864               
+       06_resnet50_DeepLabV3Plus        resnet50 DeepLabV3Plus      0.8372      0.8235     0.8512     0.7607      9.5891         26.6780  7.0310        4.4346        1345.5750               
+               07_resnet152_Unet       resnet152          Unet      0.8279      0.8134     0.8426     0.7514     12.0685         67.1570 15.6270       10.9128         750.3678               
+              08_resnet152_MAnet       resnet152         MAnet      0.7705      0.7535     0.7864     0.6843     19.2023        182.0760 21.7150       12.7544         598.7277               
+      09_resnet152_DeepLabV3Plus       resnet152 DeepLabV3Plus      0.8283      0.8132     0.8422     0.7512     10.3720         61.3140 14.4790       10.7666         814.8324               
+
+Rentang Dice antar-encoder: 0.0229 | antar-decoder: 0.0715
+Urutan decoder pada setiap encoder: efficientnet-b0: Unet > DeepLabV3Plus > MAnet | resnet50: DeepLabV3Plus > Unet > MAnet | resnet152: DeepLabV3Plus > Unet > MAnet
+Batas ukuran tumor (persen luas citra): kecil < 0.81 <= sedang < 1.88 <= besar
+
+Pasangan konsisten berbeda: 31 dari 36

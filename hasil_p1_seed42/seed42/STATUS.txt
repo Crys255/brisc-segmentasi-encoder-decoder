@@ -1,0 +1,13 @@
+===== mulai 2026-12-07 12:02:18 | seed 42 | TAHAP LATIH =====
+2026-12-07 12:14:58 OK    01_efficientnet-b0_Unet | epoch terbaik 58 dari 73 | Dice validasi 0.8542 | 12.16 menit
+2026-12-07 12:27:50 OK    02_efficientnet-b0_MAnet | epoch terbaik 29 dari 44 | Dice validasi 0.8012 | 9.35 menit
+2026-12-07 12:39:00 OK    03_efficientnet-b0_DeepLabV3Plus | epoch terbaik 51 dari 66 | Dice validasi 0.8542 | 10.61 menit
+2026-12-07 12:48:49 OK    04_resnet50_Unet | epoch terbaik 35 dari 50 | Dice validasi 0.8318 | 7.91 menit
+2026-12-07 13:25:09 OK    05_resnet50_MAnet | epoch terbaik 70 dari 85 | Dice validasi 0.7657 | 25.56 menit
+===== mulai 2026-12-07 13:49:55 | seed 42 | TAHAP LATIH =====
+2026-12-07 13:59:15 OK    06_resnet50_DeepLabV3Plus | epoch terbaik 66 dari 81 | Dice validasi 0.8299 | 11.09 menit
+2026-12-07 14:16:01 OK    07_resnet152_Unet | epoch terbaik 29 dari 44 | Dice validasi 0.8320 | 14.42 menit
+2026-12-07 15:12:49 OK    08_resnet152_MAnet | epoch terbaik 97 dari 100 | Dice validasi 0.7898 | 45.2 menit
+2026-12-07 15:41:11 OK    09_resnet152_DeepLabV3Plus | epoch terbaik 66 dari 81 | Dice validasi 0.8303 | 25.42 menit
+9 dari 9 run OK. SEMUA AMAN
+Seed yang belum selesai dilatih: [43, 44]. Tahap uji dijalankan setelah semuanya selesai.

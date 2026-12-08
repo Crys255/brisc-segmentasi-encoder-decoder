@@ -1,0 +1,10 @@
+{
+  "encoder": "resnet152",
+  "arch": "DeepLabV3Plus",
+  "seed": 42,
+  "dice_macro": 0.8283248999151777,
+  "iou_macro": 0.7511850615841903,
+  "hd95_macro": 10.371972744182044,
+  "gflops": 14.479,
+  "parameter_juta": 61.314
+}

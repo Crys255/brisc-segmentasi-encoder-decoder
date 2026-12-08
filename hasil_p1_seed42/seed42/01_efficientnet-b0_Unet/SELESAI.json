@@ -1,0 +1,10 @@
+{
+  "encoder": "efficientnet-b0",
+  "arch": "Unet",
+  "seed": 42,
+  "dice_macro": 0.8545212765599822,
+  "iou_macro": 0.7840632746807309,
+  "hd95_macro": 8.873309620602239,
+  "gflops": 2.297,
+  "parameter_juta": 6.252
+}

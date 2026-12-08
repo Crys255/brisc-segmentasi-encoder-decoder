@@ -1,0 +1,18 @@
+{
+  "encoder": "resnet50",
+  "arch": "DeepLabV3Plus",
+  "seed": 42,
+  "parameter": 26677842,
+  "parameter_juta": 26.678,
+  "gflops_fvcore": 7.031,
+  "waktu_inferensi_ms_rata2": 4.4346407521516085,
+  "waktu_inferensi_ms_std": 0.17548190426617635,
+  "waktu_inferensi_ms_median": 4.533661529421806,
+  "pemanasan": 10,
+  "pengukuran": 100,
+  "batch_waktu": 1,
+  "throughput_citra_per_detik": 1345.5750418219636,
+  "batch_throughput": 32,
+  "presisi": "float32",
+  "perangkat": "NVIDIA GeForce RTX 5080"
+}

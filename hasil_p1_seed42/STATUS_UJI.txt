@@ -1,0 +1,13 @@
+===== mulai 2026-12-07 13:37:14 | TAHAP UJI | seed [42, 43, 44] | SEBAGIAN =====
+2026-12-07 13:37:34 OK    seed42/01_efficientnet-b0_Unet | Dice macro 0.8545 | HD95 8.87 | 2.297 GFLOPs
+2026-12-07 13:37:54 OK    seed42/02_efficientnet-b0_MAnet | Dice macro 0.7859 | HD95 17.41 | 2.203 GFLOPs
+2026-12-07 13:38:14 OK    seed42/03_efficientnet-b0_DeepLabV3Plus | Dice macro 0.8455 | HD95 8.67 | 1.109 GFLOPs
+2026-12-07 13:38:34 OK    seed42/04_resnet50_Unet | Dice macro 0.8342 | HD95 11.01 | 8.18 GFLOPs
+2026-12-07 13:38:54 OK    seed42/05_resnet50_MAnet | Dice macro 0.7456 | HD95 22.18 | 14.268 GFLOPs
+TAHAP UJI: 5 run diuji. SEMUA AMAN
+===== mulai 2026-12-08 08:14:16 | TAHAP UJI | seed [42, 43, 44] | SEBAGIAN =====
+2026-12-08 08:14:36 OK    seed42/06_resnet50_DeepLabV3Plus | Dice macro 0.8372 | HD95 9.59 | 7.031 GFLOPs
+2026-12-08 08:14:56 OK    seed42/07_resnet152_Unet | Dice macro 0.8279 | HD95 12.07 | 15.627 GFLOPs
+2026-12-08 08:15:16 OK    seed42/08_resnet152_MAnet | Dice macro 0.7705 | HD95 19.20 | 21.715 GFLOPs
+2026-12-08 08:15:36 OK    seed42/09_resnet152_DeepLabV3Plus | Dice macro 0.8283 | HD95 10.37 | 14.479 GFLOPs
+TAHAP UJI: 9 run diuji. SEMUA AMAN

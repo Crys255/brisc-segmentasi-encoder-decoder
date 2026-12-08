@@ -1,0 +1,52 @@
+[2026-12-07 12:18:05] Data: latih 3235, validasi 571, uji tidak dimuat | perangkat cuda | tahap latih
+[2026-12-07 12:18:05] Mulai baru: efficientnet-b0 + MAnet, seed 42, amp=bfloat16, parameter 9.09 juta
+[2026-12-07 12:18:19] epoch   1 | loss 0.4669 | loss val 0.4257 | Dice val 0.5598 (gl 0.350 me 0.762 pi 0.568) | lr 1.00e-03 | 14 dtk | TERBAIK
+[2026-12-07 12:18:32] epoch   2 | loss 0.3516 | loss val 0.2857 | Dice val 0.6834 (gl 0.468 me 0.806 pi 0.776) | lr 1.00e-03 | 13 dtk | TERBAIK
+[2026-12-07 12:18:45] epoch   3 | loss 0.3135 | loss val 0.3372 | Dice val 0.6258 (gl 0.364 me 0.760 pi 0.753) | lr 1.00e-03 | 13 dtk | tanpa perbaikan 1/15
+[2026-12-07 12:18:58] epoch   4 | loss 0.2829 | loss val 0.2528 | Dice val 0.7210 (gl 0.484 me 0.868 pi 0.811) | lr 1.00e-03 | 13 dtk | TERBAIK
+[2026-12-07 12:19:11] epoch   5 | loss 0.2637 | loss val 0.2583 | Dice val 0.7048 (gl 0.529 me 0.801 pi 0.785) | lr 1.00e-03 | 13 dtk | tanpa perbaikan 1/15
+[2026-12-07 12:19:25] epoch   6 | loss 0.2519 | loss val 0.3795 | Dice val 0.5512 (gl 0.463 me 0.653 pi 0.538) | lr 1.00e-03 | 13 dtk | tanpa perbaikan 2/15
+[2026-12-07 12:19:38] epoch   7 | loss 0.2953 | loss val 0.3857 | Dice val 0.6467 (gl 0.457 me 0.794 pi 0.689) | lr 1.00e-03 | 13 dtk | tanpa perbaikan 3/15
+[2026-12-07 12:19:51] epoch   8 | loss 0.2855 | loss val 0.2601 | Dice val 0.7003 (gl 0.471 me 0.831 pi 0.799) | lr 1.00e-03 | 13 dtk | tanpa perbaikan 4/15
+[2026-12-07 12:20:03] epoch   9 | loss 0.2472 | loss val 0.2475 | Dice val 0.7297 (gl 0.514 me 0.880 pi 0.795) | lr 5.00e-04 | 12 dtk | TERBAIK
+[2026-12-07 12:20:16] epoch  10 | loss 0.2391 | loss val 0.2310 | Dice val 0.7508 (gl 0.539 me 0.885 pi 0.828) | lr 5.00e-04 | 12 dtk | TERBAIK
+[2026-12-07 12:20:29] epoch  11 | loss 0.2263 | loss val 0.2288 | Dice val 0.7348 (gl 0.523 me 0.865 pi 0.816) | lr 5.00e-04 | 12 dtk | tanpa perbaikan 1/15
+[2026-12-07 12:20:42] epoch  12 | loss 0.2221 | loss val 0.4153 | Dice val 0.5687 (gl 0.474 me 0.653 pi 0.579) | lr 5.00e-04 | 12 dtk | tanpa perbaikan 2/15
+[2026-12-07 12:20:56] epoch  13 | loss 0.2342 | loss val 0.2165 | Dice val 0.7526 (gl 0.598 me 0.865 pi 0.795) | lr 5.00e-04 | 13 dtk | TERBAIK
+[2026-12-07 12:21:09] epoch  14 | loss 0.2216 | loss val 0.1954 | Dice val 0.7787 (gl 0.605 me 0.896 pi 0.835) | lr 5.00e-04 | 13 dtk | TERBAIK
+[2026-12-07 12:21:22] epoch  15 | loss 0.2081 | loss val 0.2158 | Dice val 0.7396 (gl 0.569 me 0.882 pi 0.767) | lr 5.00e-04 | 12 dtk | tanpa perbaikan 1/15
+[2026-12-07 12:21:36] epoch  16 | loss 0.2054 | loss val 0.2249 | Dice val 0.7346 (gl 0.582 me 0.840 pi 0.783) | lr 5.00e-04 | 13 dtk | tanpa perbaikan 2/15
+[2026-12-07 12:21:49] epoch  17 | loss 0.2141 | loss val 0.2319 | Dice val 0.7336 (gl 0.530 me 0.892 pi 0.779) | lr 5.00e-04 | 12 dtk | tanpa perbaikan 3/15
+[2026-12-07 12:22:02] epoch  18 | loss 0.2287 | loss val 0.2831 | Dice val 0.7340 (gl 0.562 me 0.845 pi 0.796) | lr 5.00e-04 | 13 dtk | tanpa perbaikan 4/15
+[2026-12-07 12:22:16] epoch  19 | loss 0.2134 | loss val 0.1992 | Dice val 0.7741 (gl 0.605 me 0.891 pi 0.826) | lr 2.50e-04 | 13 dtk | tanpa perbaikan 5/15
+[2026-12-07 12:22:30] epoch  20 | loss 0.2099 | loss val 0.2184 | Dice val 0.7544 (gl 0.567 me 0.891 pi 0.806) | lr 2.50e-04 | 13 dtk | tanpa perbaikan 6/15
+[2026-12-07 12:22:43] epoch  21 | loss 0.2135 | loss val 0.2364 | Dice val 0.7226 (gl 0.504 me 0.868 pi 0.796) | lr 2.50e-04 | 13 dtk | tanpa perbaikan 7/15
+[2026-12-07 12:22:56] epoch  22 | loss 0.2021 | loss val 0.2297 | Dice val 0.7284 (gl 0.507 me 0.881 pi 0.797) | lr 2.50e-04 | 13 dtk | tanpa perbaikan 8/15
+[2026-12-07 12:23:10] epoch  23 | loss 0.1919 | loss val 0.2118 | Dice val 0.7554 (gl 0.550 me 0.899 pi 0.817) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 9/15
+[2026-12-07 12:23:23] epoch  24 | loss 0.1874 | loss val 0.1931 | Dice val 0.7772 (gl 0.601 me 0.909 pi 0.821) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 10/15
+[2026-12-07 12:23:37] epoch  25 | loss 0.1868 | loss val 0.1897 | Dice val 0.7829 (gl 0.606 me 0.905 pi 0.838) | lr 1.25e-04 | 13 dtk | TERBAIK
+[2026-12-07 12:23:51] epoch  26 | loss 0.1831 | loss val 0.1943 | Dice val 0.7730 (gl 0.609 me 0.900 pi 0.811) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 1/15
+[2026-12-07 12:24:04] epoch  27 | loss 0.1827 | loss val 0.1879 | Dice val 0.7821 (gl 0.609 me 0.905 pi 0.832) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 2/15
+[2026-12-07 12:24:18] epoch  28 | loss 0.1776 | loss val 0.1813 | Dice val 0.7886 (gl 0.638 me 0.905 pi 0.823) | lr 1.25e-04 | 13 dtk | TERBAIK
+[2026-12-07 12:24:32] epoch  29 | loss 0.1730 | loss val 0.1756 | Dice val 0.8012 (gl 0.663 me 0.906 pi 0.835) | lr 1.25e-04 | 13 dtk | TERBAIK
+[2026-12-07 12:24:45] epoch  30 | loss 0.1764 | loss val 0.1891 | Dice val 0.7711 (gl 0.604 me 0.906 pi 0.803) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 1/15
+[2026-12-07 12:24:58] epoch  31 | loss 0.1733 | loss val 0.1890 | Dice val 0.7719 (gl 0.596 me 0.901 pi 0.819) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 2/15
+[2026-12-07 12:25:11] epoch  32 | loss 0.1749 | loss val 0.1853 | Dice val 0.7782 (gl 0.593 me 0.909 pi 0.833) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 3/15
+[2026-12-07 12:25:23] epoch  33 | loss 0.1680 | loss val 0.1893 | Dice val 0.7648 (gl 0.616 me 0.891 pi 0.787) | lr 1.25e-04 | 13 dtk | tanpa perbaikan 4/15
+[2026-12-07 12:25:36] epoch  34 | loss 0.1676 | loss val 0.1735 | Dice val 0.7891 (gl 0.636 me 0.902 pi 0.828) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 5/15
+[2026-12-07 12:25:49] epoch  35 | loss 0.1642 | loss val 0.1784 | Dice val 0.7885 (gl 0.633 me 0.902 pi 0.831) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 6/15
+[2026-12-07 12:26:02] epoch  36 | loss 0.1598 | loss val 0.1749 | Dice val 0.7928 (gl 0.638 me 0.906 pi 0.834) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 7/15
+[2026-12-07 12:26:15] epoch  37 | loss 0.1642 | loss val 0.1768 | Dice val 0.7871 (gl 0.630 me 0.900 pi 0.831) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 8/15
+[2026-12-07 12:26:28] epoch  38 | loss 0.1597 | loss val 0.1714 | Dice val 0.7977 (gl 0.642 me 0.909 pi 0.843) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 9/15
+[2026-12-07 12:26:42] epoch  39 | loss 0.1598 | loss val 0.1798 | Dice val 0.7867 (gl 0.618 me 0.911 pi 0.831) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 10/15
+[2026-12-07 12:26:54] epoch  40 | loss 0.1605 | loss val 0.1787 | Dice val 0.7859 (gl 0.615 me 0.909 pi 0.834) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 11/15
+[2026-12-07 12:27:07] epoch  41 | loss 0.1576 | loss val 0.1757 | Dice val 0.7904 (gl 0.638 me 0.909 pi 0.825) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 12/15
+[2026-12-07 12:27:21] epoch  42 | loss 0.1578 | loss val 0.1742 | Dice val 0.7908 (gl 0.646 me 0.906 pi 0.820) | lr 6.25e-05 | 13 dtk | tanpa perbaikan 13/15
+[2026-12-07 12:27:34] epoch  43 | loss 0.1567 | loss val 0.1772 | Dice val 0.7866 (gl 0.628 me 0.908 pi 0.824) | lr 3.13e-05 | 13 dtk | tanpa perbaikan 14/15
+[2026-12-07 12:27:47] epoch  44 | loss 0.1534 | loss val 0.1723 | Dice val 0.7927 (gl 0.644 me 0.906 pi 0.828) | lr 3.13e-05 | 13 dtk | tanpa perbaikan 15/15
+[2026-12-07 12:27:47] PELATIHAN SELESAI (early stopping) | epoch terbaik 29 | Dice validasi 0.8012
+[2026-12-07 12:27:47] TAHAP LATIH SELESAI
+[2026-12-07 13:37:37] Data: latih 3235, validasi 571, uji 853 | perangkat cuda | tahap uji
+[2026-12-07 13:37:43] UJI 853 citra | Dice macro 0.7859 | IoU macro 0.7035 | HD95 macro 17.41 px | gl 0.666 | me 0.855 | pi 0.837
+[2026-12-07 13:37:45] KOMPLEKSITAS | 9.09 juta parameter | 2.20 GFLOPs | 7.36 ms/citra | 1946.6 citra/detik
+[2026-12-07 13:37:45] RUN SELESAI (latih + uji)

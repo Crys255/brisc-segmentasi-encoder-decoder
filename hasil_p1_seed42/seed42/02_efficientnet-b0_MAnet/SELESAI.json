@@ -1,0 +1,10 @@
+{
+  "encoder": "efficientnet-b0",
+  "arch": "MAnet",
+  "seed": 42,
+  "dice_macro": 0.7859233648412963,
+  "iou_macro": 0.7034751984003654,
+  "hd95_macro": 17.412858224068984,
+  "gflops": 2.203,
+  "parameter_juta": 9.093
+}

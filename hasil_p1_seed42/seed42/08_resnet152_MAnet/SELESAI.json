@@ -1,0 +1,10 @@
+{
+  "encoder": "resnet152",
+  "arch": "MAnet",
+  "seed": 42,
+  "dice_macro": 0.7705309039535514,
+  "iou_macro": 0.6842793759496067,
+  "hd95_macro": 19.20228139020172,
+  "gflops": 21.715,
+  "parameter_juta": 182.076
+}

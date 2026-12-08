@@ -1,0 +1,38 @@
+{
+  "encoder": "efficientnet-b0",
+  "arch": "Unet",
+  "seed": 42,
+  "epoch_dijalankan": 73,
+  "epoch_terbaik": 58,
+  "dice_val_terbaik": 0.8541828989982605,
+  "berhenti_karena": "early stopping",
+  "waktu_latih_menit": 12.16,
+  "mixed_precision": true,
+  "presisi_latih": "bfloat16",
+  "setting": {
+    "ukuran": 224,
+    "batch": 8,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "epoch_maks": 100,
+    "patience_es": 15,
+    "plateau_faktor": 0.5,
+    "plateau_patience": 3,
+    "mixed_precision": true,
+    "presisi_campuran": "bfloat16 saat latih; validasi dan uji float32",
+    "rotasi_derajat": 15.0,
+    "peluang_cermin": 0.5,
+    "hd95_tanpa_prediksi": 100.0,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "split_seed": 42
+  }
+}

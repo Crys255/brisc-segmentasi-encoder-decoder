@@ -1,0 +1,18 @@
+{
+  "encoder": "efficientnet-b0",
+  "arch": "Unet",
+  "seed": 42,
+  "parameter": 6251614,
+  "parameter_juta": 6.252,
+  "gflops_fvcore": 2.297,
+  "waktu_inferensi_ms_rata2": 5.7650121208280325,
+  "waktu_inferensi_ms_std": 0.015268569751308357,
+  "waktu_inferensi_ms_median": 5.764250410720706,
+  "pemanasan": 10,
+  "pengukuran": 100,
+  "batch_waktu": 1,
+  "throughput_citra_per_detik": 1911.6696254251058,
+  "batch_throughput": 32,
+  "presisi": "float32",
+  "perangkat": "NVIDIA GeForce RTX 5080"
+}

@@ -1,0 +1,10 @@
+{
+  "encoder": "efficientnet-b0",
+  "arch": "DeepLabV3Plus",
+  "seed": 42,
+  "dice_macro": 0.8455037703017002,
+  "iou_macro": 0.7670998678297872,
+  "hd95_macro": 8.66501230210688,
+  "gflops": 1.109,
+  "parameter_juta": 4.908
+}
