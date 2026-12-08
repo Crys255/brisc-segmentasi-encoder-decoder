@@ -1,0 +1,13 @@
+# torch 2.11.0 dan torchvision 0.26.0 dipasang terpisah dari index CUDA 12.8 (lihat 00_setup.sh)
+segmentation-models-pytorch==0.6.0
+timm==1.0.31
+huggingface_hub==2.4.0
+safetensors==0.8.0
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+pillow==12.3.0
+fvcore==0.1.5.post20221221
+iopath==0.1.10
+tqdm==4.70.1
+matplotlib==3.11.2
